@@ -75,28 +75,6 @@ Gradient-weighted Class Activation Mapping (Grad-CAM) is used to visualize which
 
 ---
 
-## 4. AI Symptom-Based Chatbot
-
-### 📌 Overview
-An AI-powered chatbot designed to assess pneumonia risk based on user-reported symptoms and provide precautionary guidance.
-
-### ⚙️ Features
-- Symptom severity scoring system
-- Risk categorization (Low, Moderate, High, Critical)
-- AI-generated medical advice and precautions
-
-### 🧠 Working Principle
-- Weighted scoring of symptoms
-- Risk percentage calculation
-- Integration with generative AI for recommendations
-
-### 📊 Role in This Project
-- Acts as a **pre-diagnostic tool**
-- Supports early-stage screening
-- Enhances user interaction and accessibility
-
----
-
 # 🌍 Real-World Applications
 
 ## 🏥 Healthcare & Clinical Diagnosis
