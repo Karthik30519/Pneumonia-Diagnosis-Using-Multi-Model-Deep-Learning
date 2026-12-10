@@ -128,7 +128,7 @@ This system demonstrates how combining multiple deep learning models with explai
 
 ## 👤 Author
 
-**Vamsi Krishna Gondu**
+**Parupalli Phani Bhushan Satya Karthik**
 
 AI Research Aspirant
 
