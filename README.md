@@ -130,7 +130,7 @@ This system demonstrates how combining multiple deep learning models with explai
 
 **Parupalli Phani Bhushan Satya Karthik**
 
-B.Tech Computer Science and Engineering, Specialized in Artificial Intelligence & Intelligent Process Automation
+B.Tech Computer Science and Engineering
 
 KL University, India
 
